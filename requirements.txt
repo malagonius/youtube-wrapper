@@ -1,0 +1,7 @@
+# Fast path: fetch existing YouTube captions (human-made or auto-generated)
+youtube-transcript-api>=0.6.2
+
+# Fallback path: download audio + transcribe locally with Whisper (AI).
+# Comment these out if you only want the captions path.
+yt-dlp>=2024.4.9
+openai-whisper>=20231117

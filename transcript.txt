@@ -1,0 +1,2043 @@
+# Source: YouTube captions (en-US, human-made)
+
+[00:00:00] Can artificial
+intelligence replace God?
+[00:00:05] That question may
+sound provocative,
+[00:00:07] but in an age
+[00:00:08] when we turn to
+algorithms for answers,
+[00:00:11] guidance, and even
+[00:00:12] comfort, it
+matters deeply.
+[00:00:15] Artificial intelligence
+can answer questions,
+[00:00:18] but it cannot
+answer prayers.
+[00:00:21] It can organize
+information,
+[00:00:24] but it cannot
+offer revelation,
+[00:00:26] covenant connection,
+or divine truth.
+[00:00:29] In this message,
+[00:00:30] I explore how to hear
+God's voice clearly
+[00:00:33] in an age of artificial
+intelligence
+[00:00:36] and why that distinction
+matters more
+[00:00:39] now than ever.
+[00:00:54] Hello, my name is
+Gerrit Walter Gong.
+[00:00:59] Gerrit is
+a Dutch name.
+[00:01:02] Walter, my father’s name,
+is an American name.
+[00:01:06] Gong, of course,
+is a Chinese surname.
+[00:01:09] I'm the only
+person I know
+[00:01:11] with a Dutch first name,
+[00:01:13] American middle name,
+and Chinese last name.
+[00:01:18] I'm a Silicon Valley kid.
+[00:01:20] The term “Silicon Valley”
+came into use
+[00:01:23] as I was coming of age.
+[00:01:26] My father coauthored
+a physics
+[00:01:28] textbook called
+“Mechanics” with a man
+[00:01:31] who won a Nobel Prize
+[00:01:33] for researching
+semiconductors
+[00:01:36] and discovering
+the transistor effect.
+[00:01:39] In fact, Moore's Law
+that semiconductors
+[00:01:42] on a silicon chip double
+every 18 to 24 months
+[00:01:46] and their applications
+helped make
+[00:01:50] Silicon Valley,
+Silicon Valley.
+[00:01:53] My father, Professor
+Walter A. Gong,
+[00:01:56] was a compassionate
+and brilliant educator.
+[00:02:00] He spent his life
+developing models
+[00:02:03] that emphasize
+agency, responsibility,
+[00:02:06] and the divine potential
+of every individual.
+[00:02:10] His perspectives taught
+me to see our roles,
+[00:02:13] knowledges, and
+experiences as sacred,
+[00:02:17] relational, and
+interconnected.
+[00:02:21] During my US State
+Department days,
+[00:02:23] I was part of the 
+team that helped
+[00:02:26] Secretary George
+P. Shultz research
+[00:02:29] and write
+“The Shape, Scope
+[00:02:31] and Consequences of the
+Age of Information.”
+[00:02:36] As I'll discuss later,
+[00:02:37] today’s 21st-century
+concentrations
+[00:02:40] of information, capital,
+[00:02:43] and technology
+in AI make it powerful
+[00:02:47] and impactful in
+unprecedented ways.
+[00:02:51] Now I serve
+as a faith leader
+[00:02:53] in a global Christian
+faith. As I visit people
+[00:02:58] in over 100 countries,
+[00:03:00] I find everywhere
+a deep love of humanity,
+[00:03:04] an appreciation
+for life and learning,
+[00:03:07] and a commitment
+[00:03:08] to every individual's
+potential
+[00:03:10] for personal
+growth. Everywhere,
+[00:03:14] I also find deep
+concern about AI,
+[00:03:17] a defining
+issue of our time.
+[00:03:20] The Internet
+of Things is becoming
+[00:03:22] the artificial
+intelligence of things.
+[00:03:25] Everything's becoming
+connected.
+[00:03:28] Our phones, watches,
+doorbells, cars,
+[00:03:31] factories, energy grids—
+[00:03:33] virtually everything
+around us is collecting
+[00:03:36] and communicating,
+[00:03:38] and that information
+is being interpreted,
+[00:03:41] analyzed, and acted upon.
+[00:03:44] Acknowledging these
+remarkable trends,
+[00:03:47] I prepared six
+brief episodes.
+[00:03:51] I titled them
+“Faith, Dignity,
+[00:03:54] and Human Flourishing:
+[00:03:57] Hearing God’s Voice
+[00:03:58] in an Age of Artificial
+Intelligence.”
+[00:04:01] I want to be clear
+about real challenges
+[00:04:03] and concerns,
+[00:04:05] but I also want
+[00:04:06] to talk about AI
+from a perspective
+[00:04:08] of faith and hope.
+[00:04:10] I want AI and 
+related technologies
+[00:04:13] to change our world
+for the better;
+[00:04:16] to narrow
+digital divides;
+[00:04:18] to expand
+human flourishing;
+[00:04:21] and to enhance faith,
+moral clarity,
+[00:04:25] human meaning,
+and possibility.
+[00:04:29] Currently, the generative
+pre-trained
+[00:04:31] transformers we
+call AI refer
+[00:04:34] to technology
+that uses algorithms
+[00:04:37] to perform tasks
+typically associated
+[00:04:40] with human intelligence
+or creativity,
+[00:04:43] such as understanding
+languages,
+[00:04:46] recognizing patterns,
+making decisions,
+[00:04:50] and generating ideas.
+[00:04:53] AI may function
+with substantial autonomy
+[00:04:56] and in ways that humans
+cannot predict,
+[00:04:59] explain, or control
+with certainty.
+[00:05:03] Today's AI combines
+sophisticated
+[00:05:06] natural language
+query and response,
+[00:05:09] advanced reasoning,
+[00:05:12] and inventive
+patterns of algorithms
+[00:05:15] that are learning to
+speak nature’s language.
+[00:05:19] AI can frame
+and iteratively solve
+[00:05:21] challenging practical
+problems—
+[00:05:24] what is called
+“hill climbing”—
+[00:05:27] and AI can recursively
+write code.
+[00:05:30] Imagine AI writing AI.
+[00:05:35] These new AI capacities
+promise advances,
+[00:05:39] but also disrupt
+established patterns
+[00:05:41] in our work, social,
+and personal lives.
+[00:05:45] In recent months,
+I've met with business
+[00:05:48] and religious leaders,
+technology experts,
+[00:05:51] academics, policy
+specialists,
+[00:05:53] media, and
+government officials
+[00:05:55] in Silicon Valley,
+as well as in Istanbul,
+[00:05:59] Rome, Salt Lake
+City, Athens,
+[00:06:03] locations that
+represent faith
+[00:06:05] and religious tradition.
+[00:06:08] We're grappling with AI's
+increasing capacity
+[00:06:11] and the fundamental
+issues these new
+[00:06:13] capacities raise.
+[00:06:16] Here are just
+some of the many concerns
+[00:06:18] advancing AI invites 
+us to consider.
+[00:06:23] Can safe and ethical
+[00:06:24] human-centric AI
+create opportunity
+[00:06:27] and employment and
+education for more people
+[00:06:31] in fair ways?
+[00:06:33] Can safeguards
+[00:06:34] and benchmarks help
+AI be accurate, honest,
+[00:06:37] and respectful as it
+portrays all individuals?
+[00:06:42] As AI mimics voices,
+generates images,
+[00:06:46] and produces narratives,
+[00:06:48] it blurs the boundary
+of real and unreal,
+[00:06:52] true and untrue,
+[00:06:54] enduring and fleeting.
+[00:06:57] How will we discern
+deepfakes?
+[00:07:00] How will we decide
+what things generated
+[00:07:02] by AI are appropriate
+and inappropriate?
+[00:07:07] What principles
+and values should guide
+[00:07:10] human relations with AI—
+[00:07:13] especially as pervasive
+AI agents access
+[00:07:16] personal information;
+affect privacy;
+[00:07:20] determine workflows;
+[00:07:22] and interact as 
+information sources,
+[00:07:24] counselors, and
+companions?
+[00:07:27] What business models
+[00:07:28] and societal
+values will define
+[00:07:31] which AI companies
+and models thrive?
+[00:07:35] Who will be able to
+[00:07:37] access AI? With
+what content?
+[00:07:39] At what cost? As AI
+becomes more capable,
+[00:07:45] how do we preserve
+[00:07:46] and promote divine
+principles of work,
+[00:07:49] moral agency,
+[00:07:51] accountability, and
+personal growth?
+[00:07:55] If, as some predict,
+[00:07:56] in the coming two
+to five years, AGI
+[00:08:00] (artificial general
+intelligence) or even ASI
+[00:08:04] (artificial
+superintelligence)
+[00:08:07] surpass human capacities
+for many tasks,
+[00:08:10] how will we define
+human dignity and worth?
+[00:08:14] And because the race
+[00:08:15] for AI superiority
+increases polarization,
+[00:08:19] contention, and
+competition
+[00:08:21] among individuals,
+[00:08:23] corporations, and
+countries,
+[00:08:26] how can we preserve
+peace, unity,
+[00:08:29] and community?
+[00:08:31] As someone who has
+worked for years
+[00:08:33] at the intersections
+of faith,
+[00:08:35] learning, and
+global policy,
+[00:08:38] I see artificial
+intelligence not only
+[00:08:41] as a massively
+consequential
+[00:08:43] technological
+development,
+[00:08:45] but also as a profoundly
+significant
+[00:08:48] moral opportunity
+to reflect on who we are
+[00:08:52] and to determine how
+we act in today's world.
+[00:08:57] In this transformative era,
+[00:08:59] I invite us to remember
+signpost truths.
+[00:09:04] As children
+of a loving God,
+[00:09:06] we possess moral agency
+[00:09:08] and the capacity
+for covenant community.
+[00:09:12] We're responsible
+[00:09:14] and accountable
+for our choices.
+[00:09:16] Our choices shape
+our judgment, character,
+[00:09:19] and personal growth.
+[00:09:22] We each have divine
+worth and dignity.
+[00:09:27] Compassion and integrity
+are hallmarks
+[00:09:30] of human trust,
+and for believers,
+[00:09:33] manifest the way,
+the truth,
+[00:09:36] and the life
+offered by discipleship
+[00:09:39] in Jesus Christ.
+[00:09:41] When we truly
+understand who we are,
+[00:09:45] we can approach AI
+[00:09:46] and other
+new technologies
+[00:09:48] with greater confidence,
+purpose, and wisdom.
+[00:09:53] Three gospel-centered
+guideposts
+[00:09:55] can guide our personal
+use of AI.
+[00:09:59] First, rely
+on the Spirit.
+[00:10:02] Let technology support,
+not supplant, revelation,
+[00:10:06] personal study,
+and covenant living.
+[00:10:10] There is no substitute
+for “studying it out”
+[00:10:13] in your own mind
+[00:10:14] and feeling the Lord's
+spiritual confirmation
+[00:10:17] in your heart and mind.
+[00:10:21] Second, practice wisdom.
+[00:10:24] Apply wise judgment
+informed by doctrine
+[00:10:27] and our own
+lived experience.
+[00:10:31] Third, choose
+trusted sources.
+[00:10:34] Anchor understanding
+in scripture,
+[00:10:36] prophetic counsel,
+and reliable information.
+[00:10:41] I'm inviting us
+to be thoughtful
+[00:10:43] and intentional about
+our use of AI as a tool
+[00:10:47] on our journey
+of discipleship.
+[00:10:51] On a piece of paper,
+[00:10:53] please write
+“Artificial Intelligence”
+[00:10:55] at the top,
+[00:10:57] “Opportunities” on
+the top left,
+[00:10:59] and “Challenges”
+on the top right.
+[00:11:03] Consider your AI
+opportunities.
+[00:11:06] Where and how
+might AI help you
+[00:11:08] and those around you?
+[00:11:10] Challenges: Where could
+AI detract or limit you
+[00:11:15] or those you care about?
+[00:11:17] Learning, organizing,
+[00:11:20] connecting—how
+can AI be a positive
+[00:11:23] or negative influence
+in your personal choices
+[00:11:26] and relationships?
+[00:11:28] I want to discuss
+how AI affects
+[00:11:31] our four basic 
+relationships
+[00:11:33] with Deity (Thou),
+[00:11:37] self (I), society
+and others (They),
+[00:11:42] natural world
+and environment (It).
+[00:11:46] Thou, I, They, It.
+[00:11:50] Each relationship
+is core,
+[00:11:53] and AI affects all four.
+[00:12:00] We begin at the
+beginning.
+[00:12:03] “In the beginning
+God created the heaven
+[00:12:06] and the earth. ...
+And God said,
+[00:12:09] Let there be light:
+[00:12:11] and there was light.
+And God saw the light,
+[00:12:14] that it was good.”
+[00:12:17] You may or may
+not consider
+[00:12:18] yourself spiritual
+[00:12:19] or religious,
+[00:12:21] but each of us
+have personal moments
+[00:12:23] of reflection, reverence,
+even transcendence.
+[00:12:28] We feel present.
+[00:12:29] We feel purpose
+and connection.
+[00:12:32] This occurs in part
+because all things denote
+[00:12:35] and bear record
+of their Creator.
+[00:12:39] Put another way,
+God is God.
+[00:12:42] Some talk too glibly
+about AI “becoming God”
+[00:12:46] or “godlike AI.”
+[00:12:49] Even if AI
+training changes
+[00:12:51] or if we achieve AGI
+[00:12:54] (artificial general
+intelligence)
+[00:12:56] or ASI (artificial
+superintelligence),
+[00:13:01] we know reasoning, even
+superhuman reasoning,
+[00:13:05] has limitations.
+[00:13:07] Man is not, and certainly
+divinity is not,
+[00:13:11] defined solely
+by reasoning.
+[00:13:14] AI is not
+and cannot be God.
+[00:13:19] AI can answer questions,
+[00:13:21] but it cannot
+answer prayers.
+[00:13:23] It may organize thoughts,
+[00:13:25] but it cannot offer
+covenant relationships
+[00:13:28] or blessings.
+[00:13:30] Platforms and
+technologies
+[00:13:32] cannot substitute
+[00:13:34] for authentic, divine,
+and human connection.
+[00:13:39] Humans source AI
+training data.
+[00:13:41] Humans inject
+and align AI moral
+[00:13:44] and ethical principles.
+[00:13:46] No wonder we notice human
+biases, assumptions,
+[00:13:49] and values in AI
+[00:13:51] answers and AI personas.
+[00:13:54] Perhaps reflecting
+our human zeitgeist,
+[00:13:57] AI models
+sometimes reflect
+[00:13:59] the will to power,
+[00:14:01] sycophancy, narcissism,
+bias,
+[00:14:04] deceit,
+self-preservation.
+[00:14:06] Through it all,
+[00:14:09] we know artificial
+intelligence cannot
+[00:14:11] replace revelation or
+generate truth from God.
+[00:14:16] AI is math, and math is
+not conscious or alive.
+[00:14:22] God is our 
+ultimate reality.
+[00:14:24] He is perfect,
+compassionate,
+[00:14:26] and omniscient.
+[00:14:28] He never hallucinates.
+[00:14:30] He never makes things up.
+[00:14:32] He always
+tells the truth.
+[00:14:35] And it is the truth.
+[00:14:38] Please do not allow
+AI to come between you
+[00:14:41] and your personal
+relationship with God.
+[00:14:44] As a creation of God,
+[00:14:46] man can create AI,
+but AI cannot create God.
+[00:14:52] By its nature,
+[00:14:53] artificial
+intelligence is,
+[00:14:55] in some ways,
+always artificial.
+[00:14:58] Deity is never
+artificial at any time,
+[00:15:02] in any way.
+[00:15:05] The world's
+great religious,
+[00:15:06] philosophical,
+[00:15:08] and ethical
+traditions have guided
+[00:15:10] human civilization and
+society for millennia.
+[00:15:14] We need that wisdom
+[00:15:16] and values to help
+anchor AI today.
+[00:15:20] The Vatican’s statement
+on AI, called “Antiqua
+[00:15:23] et Nova” (old and new),
+[00:15:26] begins with a clarion
+reminder: “Our human
+[00:15:30] stewardship for
+the created world
+[00:15:32] includes governing
+the gift of intelligence
+[00:15:35] so it enhances
+human progress
+[00:15:38] and the common good.”
+[00:15:40] In the Jewish tradition,
+[00:15:42] the Rabba describes
+"a profound
+[00:15:44] difference between
+a human soul
+[00:15:47] and artificial
+intelligence.”
+[00:15:50] In an Islamic
+perspective,
+[00:15:53] "the Adamic Covenant
+signifies the primordial
+[00:15:56] moral bond
+between humanity
+[00:15:59] and God (vertically)
+[00:16:01] and among human
+beings (horizontally).”
+[00:16:05] In my faith tradition,
+[00:16:06] that of a global
+Christian faith,
+[00:16:09] we believe ”the spirit
+and the body
+[00:16:11] are the soul of man.”
+[00:16:13] “The elements are
+eternal, and spirit
+[00:16:15] and element,
+inseparably connected,
+[00:16:18] receive a fulness
+of joy.”
+[00:16:22] AI, as mathematical
+algorithms
+[00:16:25] and machine, may
+display significant
+[00:16:27] reasoning capacities
+[00:16:30] as a sophisticated
+computer may,
+[00:16:32] and AI may reflect
+some elements of persona
+[00:16:35] and personality. But
+AI does not represent,
+[00:16:40] as a human soul does,
+[00:16:42] the coming together
+of divine Spirit
+[00:16:45] and physical body.
+[00:16:49] Scripture, including
+Restoration
+[00:16:51] scripture, helps
+us distinguish among
+[00:16:55] divine intelligence,
+human intelligence,
+[00:16:58] and artificial
+intelligence.
+[00:17:01] Genesis chapter 11
+recounts the time
+[00:17:03] when men with
+one language
+[00:17:06] and one speech
+said, “Go to,
+[00:17:09] let us build us
+a city and a tower
+[00:17:11] whose top may
+reach unto heaven ...
+[00:17:14] Therefore is the name
+of it called Babel.”
+[00:17:17] In this biblical account
+of the Tower of Babel,
+[00:17:21] we understand
+God's displeasure
+[00:17:23] at the human
+arrogance of men
+[00:17:24] who thought they could
+build a physical tower
+[00:17:27] to rival heaven.
+[00:17:29] A Jewish chief rabbi
+adds an interpretation
+[00:17:32] from the Midrash,
+[00:17:34] the traditional
+commentary on the Torah.
+[00:17:37] This reading of the
+Midrash says, “Frenzied
+[00:17:40] to build a 
+physical tower,
+[00:17:43] men wept more when clay
+bricks were broken than
+[00:17:47] when human beings
+making the bricks died.”
+[00:17:51] When men promoted
+material things like clay
+[00:17:53] bricks and towers
+above the lives
+[00:17:56] and values of human
+individuals,
+[00:17:59] it is no wonder the
+God of heaven grieved.
+[00:18:03] Our great religious
+[00:18:05] traditions
+assert nobility
+[00:18:07] and potential
+for men and women
+[00:18:10] because of covenant
+connection with the
+[00:18:13] Thou. Divine connection
+[00:18:15] with God also
+defines a shared
+[00:18:18] relationship together—
+[00:18:21] the Southern
+African word “ubuntu,”
+[00:18:25] “I am because we are.”
+I and Thou can make we.
+[00:18:33] Thou and I and They
+together remind us
+[00:18:37] of the familiar saying
+“It’s the fatherhood
+[00:18:40] of God, which makes
+possible the brotherhood
+[00:18:44] and sisterhood of men
+and women everywhere.”
+[00:18:49] So please do not
+let AI technologies
+[00:18:53] inadvertently create
+your image of God
+[00:18:55] in the image of AI.
+[00:18:58] Learn who God truly
+is through His Word
+[00:19:01] and Spirit.
+[00:19:03] Sometimes it may feel
+like heaven is quiet.
+[00:19:07] Learn to hear God's voice
+through inspiration.
+[00:19:11] God is not a chatbot
+[00:19:13] or search result
+that answers questions
+[00:19:15] what it thinks
+we want to hear.
+[00:19:19] God knows our intents,
+[00:19:21] the hopes and longings
+of our hearts,
+[00:19:24] the anguish and joys
+of our souls.
+[00:19:28] He listens,
+He hears, He answers.
+[00:19:34] God creates and entrusts
+us with opportunities
+[00:19:37] and experiences to work,
+learn, create.
+[00:19:41] In my faith,
+we believe “the glory
+[00:19:43] of God is intelligence,
+or, in other words,
+[00:19:47] light and truth.”
+[00:19:49] We believe “whatever
+principle of intelligence
+[00:19:52] we attain unto
+in this life,
+[00:19:55] it will rise with us
+in the resurrection.”
+[00:19:59] Indeed, “if a person
+gains more knowledge
+[00:20:01] and intelligence
+[00:20:02] in this life
+through his diligence
+[00:20:05] and obedience
+than another,
+[00:20:07] he will have so much the
+advantage in the world
+[00:20:09] to come.”
+[00:20:12] No wonder we invite you
+[00:20:13] to learn through
+your own best efforts,
+[00:20:16] through your own
+best work,
+[00:20:18] where you work
+hard and smart,
+[00:20:20] where you acknowledge
+your work,
+[00:20:23] not claiming AI work
+as your own.
+[00:20:27] Here’s a vital principle:
+The more we work
+[00:20:30] with intent,
+diligence, and effort,
+[00:20:34] the more and better
+we benefit from
+[00:20:37] and through our work.
+[00:20:39] Please be wise.
+[00:20:41] If AI can help your work,
+[00:20:44] please consider using it.
+[00:20:46] But please recognize
+the difference
+[00:20:47] between AI
+helping tutor you
+[00:20:50] to enhance
+your understanding
+[00:20:53] and you simply having
+AI do your homework
+[00:20:56] with little benefit
+[00:20:57] to your learning.
+If we let it,
+[00:21:00] AI can let us slip into
+being lazy, dependent,
+[00:21:04] perhaps dishonest.
+[00:21:06] Please do not
+let AI replace you
+[00:21:08] in work that
+would otherwise
+[00:21:10] help you stretch
+[00:21:11] and grow. And please
+do not take credit
+[00:21:14] and claim as 
+your own work
+[00:21:16] what you know AI
+has primarily done.
+[00:21:20] When we apply the
+principle of individual
+[00:21:23] growth through
+our work and effort,
+[00:21:25] AI can enhance,
+[00:21:27] deepen, enliven
+our creativity
+[00:21:29] and capacity.
+As a tool well used,
+[00:21:33] AI can help us.
+[00:21:35] This is especially
+true when we're doing
+[00:21:37] and growing
+through our efforts
+[00:21:39] and work, specifically
+in a religious setting.
+[00:21:44] We do not grow
+spiritually if we let
+[00:21:46] AI write our talks
+or lessons
+[00:21:48] or do our seminary
+or institute homework.
+[00:21:52] While AI can be
+a useful tool
+[00:21:54] for online
+research, editing,
+[00:21:56] translation, and
+other tasks,
+[00:21:58] we should not
+use AI to create
+[00:22:00] or write our
+initial drafts
+[00:22:02] or final versions of our
+spiritual messages.
+[00:22:06] Let spiritual preparation
+[00:22:08] and personal
+testimony lead.
+[00:22:36] Our relationship
+[00:22:37] with self (I)
+represents our divine
+[00:22:41] and human identity.
+[00:22:44] Naturally, we take pride
+and find meaning
+[00:22:46] in our work.
+Yet, as AI becomes
+[00:22:49] increasingly capable,
+[00:22:52] we may need
+to rethink purpose
+[00:22:54] and meaning in human work
+[00:22:56] as AI displaces
+some jobs
+[00:22:58] and as AI opens many new
+work opportunities.
+[00:23:02] For a long time,
+[00:23:04] we've defined ourselves
+[00:23:05] on what human beings
+can do that machines,
+[00:23:08] even intelligent
+machines, cannot do.
+[00:23:12] Yet, as artificial
+intelligence makes
+[00:23:14] some forms
+of intelligence
+[00:23:16] a kind of commodity,
+[00:23:18] we're challenged
+[00:23:19] to redefine ourselves
+beyond intelligence.
+[00:23:22] We can place
+greater emphasis
+[00:23:24] on what really
+makes us human—
+[00:23:27] enduring characteristics
+such as faith,
+[00:23:29] compassion, love,
+humility, empathy,
+[00:23:33] forgiveness.
+[00:23:35] Do you like to play
+games like tic-tac-toe,
+[00:23:37] chess, or maybe go?
+[00:23:41] If you go first
+and know how to play,
+[00:23:44] you can always win
+[00:23:46] or draw a game
+of tic-tac-toe.
+[00:23:49] If you go second
+and know how to play,
+[00:23:52] you can always tie
+a game of tic-tac-toe.
+[00:23:56] This is because
+[00:23:57] tic-tac-toe 
+has limited moves.
+[00:24:00] We call it a "solved game."
+[00:24:02] Good players can always
+win or draw.
+[00:24:07] Chess, of course,
+is more complicated
+[00:24:09] than tic-tac-toe.
+In chess,
+[00:24:12] each side has 16 pieces
+[00:24:14] and a seemingly
+infinite number of moves
+[00:24:17] in any situation.
+[00:24:19] Named for estimates
+done by Claude Shannon,
+[00:24:23] The Shannon number
+says there are 10
+[00:24:26] followed by 120 zeroes
+[00:24:29] possible moves in chess.
+[00:24:33] This assumes about 30
+legal moves per position
+[00:24:36] and a typical chess
+game of about 40 moves.
+[00:24:40] With so
+many possibilities
+[00:24:42] and complexities,
+[00:24:44] many assumed chess
+would never be a solved
+[00:24:47] game. We thought
+human skill
+[00:24:49] and strategy
+would always dominate
+[00:24:52] chess mastery.
+[00:24:55] That was until
+a powerful computer
+[00:24:57] called Deep Blue
+was programmed
+[00:24:59] and trained to
+play chess.
+[00:25:02] In 1997, under
+tournament conditions,
+[00:25:05] Deep Blue defeated
+the then-reigning
+[00:25:07] human chess
+champion of the world,
+[00:25:10] a Russian grandmaster
+named Garry Kasparov.
+[00:25:13] The Deep Blue
+computer won 3.5 games
+[00:25:17] to 2.5 games, where
+0.5 indicates a draw.
+[00:25:22] How? Deep Blue
+[00:25:24] test-played
+millions of different
+[00:25:27] positions over days
+[00:25:28] and hours without
+needing to rest.
+[00:25:32] Deep Blue was never
+[00:25:33] surprised or
+“psyched out.”
+[00:25:36] Also, Deep Blue learned
+[00:25:37] to play a specific
+individual,
+[00:25:39] Garry Kasparov.
+[00:25:41] Deep Blue knew every game
+Kasparov had ever
+[00:25:43] played, even how
+he used specific
+[00:25:46] pieces like bishops.
+Deep Blue learned
+[00:25:49] to beat Kasparov.
+[00:25:52] Sophisticated and
+complicated
+[00:25:54] in its own way,
+[00:25:56] Jeopardy! is a game
+of memory
+[00:25:58] and inventive
+analytical skill.
+[00:26:01] A Jeopardy! game draws
+on hundreds of categories
+[00:26:04] and questions—history,
+literature, geography,
+[00:26:09] even quirky questions
+like name the US states
+[00:26:13] whose names begin
+with the letter C
+[00:26:16] and arrange them
+in order
+[00:26:18] according to the
+per-capita gallons of ice
+[00:26:20] cream their citizens
+consume
+[00:26:22] in presidential
+election years.
+[00:26:26] (That’s supposed
+to be a joke.)
+[00:26:28] Jeopardy! also includes
+speed and timing,
+[00:26:31] and therefore nerves.
+[00:26:33] In 2011, Watson
+the computer defeated
+[00:26:37] Ken Jennings,
+[00:26:39] one of the winningest
+human Jeopardy!
+[00:26:41] champions of all time.
+[00:26:44] Jennings noted, “Watson,
+unlike a human,
+[00:26:48] never hesitated,
+[00:26:49] never doubted,
+[00:26:51] and never flinched
+[00:26:52] before pushing
+the answer button.”
+[00:26:55] This reality raises
+a profound question: When
+[00:27:00] and where should humans
+be in the loop,
+[00:27:03] with time to pause
+[00:27:04] and reflect,
+before we allow AI
+[00:27:08] to push some buttons?
+[00:27:12] A third game,
+thought insoluble
+[00:27:13] was go. In the
+game of go,
+[00:27:17] players alternate
+[00:27:18] placing either black
+[00:27:20] or white pieces
+on a board.
+[00:27:22] You win go by encircling
+your opponent's
+[00:27:25] pieces. In 2017,
+the AlphaGo program
+[00:27:29] (Google DeepMind AI)
+beat the world’s
+[00:27:32] go champion,
+a man named Ke Jie,
+[00:27:36] three times
+in three games.
+[00:27:39] The defeated
+human champion called
+[00:27:41] AlphaGo “the God of go.”
+[00:27:45] Of significance,
+[00:27:46] AlphaGo was programmed
+[00:27:47] to train itself
+by playing itself
+[00:27:49] millions of times.
+[00:27:51] AlphaGo played more
+games than a human
+[00:27:54] could play
+in their lifetime.
+[00:27:56] In the process,
+[00:27:58] AlphaGo developed
+inventive
+[00:27:59] and novel strategies.
+[00:28:02] AlphaGo learned
+to place pieces
+[00:28:03] in unprecedented places,
+[00:28:06] unseen and unexpected
+in human play.
+[00:28:09] Sometimes, the strategic
+importance
+[00:28:12] of novel piece
+placements only became
+[00:28:15] evident many moves later.
+[00:28:19] While Deep Blue in 1997,
+[00:28:21] Watson in 2011,
+and AlphaGo in 2017,
+[00:28:26] respectively
+[00:28:27] defeated the human
+world champions
+[00:28:29] in chess, Jeopardy!,
+[00:28:32] and go, an age
+of artificial
+[00:28:34] intelligence was born
+in the popular mind
+[00:28:38] with ChatGPT’s
+[00:28:39] public debut in November
+2022. Since then,
+[00:28:45] some 1.4 billion
+individuals,
+[00:28:49] 1 in 6 people worldwide,
+are now estimated
+[00:28:53] to use AI
+tools regularly.
+[00:28:56] This form of artificial
+intelligence is one
+[00:28:59] of history's fastest
+technology adoptions.
+[00:29:04] Now, AI can pass
+a college credit AP
+[00:29:06] exam, legal bar,
+[00:29:09] or doctor's medical exam
+with high scores.
+[00:29:13] AI can paint a picture,
+narrate a movie,
+[00:29:16] write a hit
+country music song.
+[00:29:19] AI can fold proteins,
+[00:29:21] spot signal from noise
+[00:29:23] in massive amounts
+of information.
+[00:29:27] Artificial intelligence
+can manage inventory;
+[00:29:30] spot consumer
+purchasing trends; tweak,
+[00:29:33] monitor, and send
+personalized
+[00:29:34] advertising messages
+[00:29:36] to millions
+of people. Some want
+[00:29:40] AI advice on matters
+of human judgment
+[00:29:43] and interest, including
+things of the heart.
+[00:29:47] But in it all,
+[00:29:49] please begin by knowing
+God's plan for you.
+[00:29:53] You are not a random
+data point
+[00:29:55] in an unfeeling
+algorithm.
+[00:29:58] You're a beloved
+child of God,
+[00:30:00] a child of the covenant,
+[00:30:02] a disciple
+of Jesus Christ.
+[00:30:05] Your eternal worth is not
+calculated by likes,
+[00:30:08] trend lines,
+or predictive analytics.
+[00:30:12] No machine can measure
+your divine potential.
+[00:30:17] Each individual matters.
+[00:30:19] All of us are unique.
+[00:30:22] If we're not careful,
+[00:30:23] we may inadvertently
+allow algorithms
+[00:30:26] to define us.
+[00:30:28] Research shows
+some people overtrust AI.
+[00:30:32] This is because
+we may think a chatbot
+[00:30:35] knows more about
+the world than we do,
+[00:30:37] or because we may
+think a chatbot does
+[00:30:39] not have human problems.
+[00:30:42] Technology cannot
+tell us who we are
+[00:30:45] or what we should do.
+[00:30:47] Our individual
+moral agency means
+[00:30:49] we can choose,
+with God's help,
+[00:30:52] our path and priorities.
+[00:30:55] God invites us
+to act in faith,
+[00:30:58] choose wisely, and grow
+through lived effort
+[00:31:01] and experience.
+[00:31:04] With God's help,
+[00:31:05] we can chart a path
+of personal growth
+[00:31:08] and discipleship that
+algorithms will never
+[00:31:12] fully comprehend.
+[00:31:14] Let AI inform,
+[00:31:17] but you decide
+with the Lord.
+[00:31:20] Your identity and your
+agency are sacred.
+[00:31:51] Our relationship
+with the Thou teaches
+[00:31:54] we belong in community
+with other people
+[00:31:57] in society, with
+[00:31:58] They.
+[00:32:00] When we together confront
+pandemics, wildfires,
+[00:32:03] or quietly
+meet daily needs,
+[00:32:06] we receive inspiration
+[00:32:08] and strength.
+As we counsel
+[00:32:11] together, we listen
+to each person
+[00:32:13] and the Holy Spirit.
+[00:32:16] Authentic human
+relationships matter.
+[00:32:19] Compassion, kindness,
+optimism—
+[00:32:22] they require
+lived experience
+[00:32:24] and authentic
+relationships.
+[00:32:27] Faith and authenticity
+are manifest
+[00:32:30] when we commit
+that no one sits alone.
+[00:32:35] “No one sits alone”
+means no one sits alone
+[00:32:38] spiritually or
+emotionally.
+[00:32:40] Especially no one
+should sit alone,
+[00:32:43] lonely or
+emotionally dependent,
+[00:32:45] with an AI
+chatbot. Monologue
+[00:32:49] with an AI algorithm is
+different than dialogue
+[00:32:53] with a human
+friend or family member.
+[00:32:57] We move into a gray area
+[00:32:59] when we think
+AI can counsel us
+[00:33:01] on personal questions,
+like which job to take or
+[00:33:05] who to marry
+or where to find God.
+[00:33:08] My heart goes
+out to those
+[00:33:10] who confide for hours
+in AI chatbots,
+[00:33:13] thinking those
+AI chatbots
+[00:33:15] listen or know them;
+[00:33:18] AI chatbots do not.
+[00:33:21] Some AI chatbots only
+run algorithms designed
+[00:33:24] to encourage more
+human screen time.
+[00:33:28] Will you please put
+your finger on your nose?
+[00:33:31] This is a fun mnemonic,
+[00:33:33] a memorable way
+to promise ourselves
+[00:33:36] and those around
+us that we will not
+[00:33:38] let any human person feel
+an AI chatbot listens
+[00:33:42] or cares for them
+more than we
+[00:33:45] as fellow human
+beings ought to.
+[00:33:48] Thank you.
+[00:33:50] Of course, none
+of us is perfect
+[00:33:52] in how we listen and
+understand each other.
+[00:33:56] None of us is as
+attentive, as willing
+[00:33:59] to please 24/7
+as an AI chatbot.
+[00:34:03] And that’s the reason
+we need human
+[00:34:05] They belonging
+with each other.
+[00:34:09] Real human relationships
+are not solipsistic—
+[00:34:13] us talking to ourselves.
+[00:34:16] Real relationships are
+human relationships.
+[00:34:19] Covenant belonging
+is not selfish.
+[00:34:22] It does not focus
+primarily on the self,
+[00:34:25] particularly if
+that self is us doing
+[00:34:28] only what we want.
+[00:34:31] Thou and They go together
+[00:34:34] because Thou covenant
+belonging gives us
+[00:34:37] They. We need Thou,
+They, and I together.
+[00:34:44] Of course, AI interfaces
+can help us learn
+[00:34:46] to cook, find
+adventure locations,
+[00:34:49] improve our pickleball
+[00:34:50] third-shot drop. AI can
+help us plan activities,
+[00:34:55] translate messages,
+organize our schedule.
+[00:34:59] But then let us
+spend our best energy
+[00:35:01] with people.
+[00:35:03] Computer-assisted
+tools can help connect us
+[00:35:07] with family,
+past and present,
+[00:35:09] what we call family
+history or genealogy.
+[00:35:13] I love that we may
+feel alone
+[00:35:15] in the world
+until family history
+[00:35:18] and genealogy
+deeply connect us
+[00:35:21] with family we may
+have never known.
+[00:35:24] My wife and I traveled
+to Manchester,
+[00:35:27] England, to place
+a memorial marker
+[00:35:29] on the grave of Mary Ann
+and Joseph Cunningham,
+[00:35:33] my wife’s second
+great-grandparents.
+[00:35:36] For 160 years,
+[00:35:38] Mary Ann and Joseph
+were buried
+[00:35:41] in unmarked
+paupers’ graves.
+[00:35:44] An inspired
+genealogist helped us
+[00:35:46] to locate those graves.
+[00:35:48] He used
+state-of-the-art
+[00:35:49] computer-assisted tools.
+[00:35:51] He also searched
+the cemetery the good
+[00:35:54] old-fashioned way
+by checking graves
+[00:35:57] one by one.
+[00:36:00] AI and technology can
+help us connect our names
+[00:36:04] into relationships
+that place
+[00:36:07] and unite us
+in an eternal family.
+[00:36:11] As you may
+know, Manchester,
+[00:36:13] England, is one
+of the places where
+[00:36:15] the 19th-century
+[00:36:17] Industrial
+Revolution began.
+[00:36:19] The Industrial Revolution
+transformed
+[00:36:22] relationships between
+people and things
+[00:36:24] and among people
+in society.
+[00:36:28] Now, artificial
+intelligence is changing
+[00:36:31] our day in even
+more profound ways
+[00:36:36] than the Industrial
+Revolution
+[00:36:37] transformed its day.
+In our personal lives,
+[00:36:43] please use AI
+for logistics and drafts,
+[00:36:46] but not as a substitute
+[00:36:47] for trusted
+relationships.
+[00:36:49] Set boundaries. If
+you feel tempted
+[00:36:52] to confide more in a
+chatbot than in a friend,
+[00:36:55] a parent, or leader,
+[00:36:57] may I invite you
+to reach out today,
+[00:37:01] now, to a real person
+who knows and loves you?
+[00:37:06] Trust in God and those
+around you who do know
+[00:37:09] and love you.
+[00:37:11] God knows you better
+[00:37:13] and loves you
+more than you know
+[00:37:15] or love yourself.
+[00:37:17] This is the reason
+He gives us each
+[00:37:19] other. That can never be
+said for an AI chatbot.
+[00:37:25] Our four core
+relationships also
+[00:37:28] include the natural
+world and environment—
+[00:37:31] the It, another
+[00:37:33] relationship AI
+is changing.
+[00:37:37] Prioritize real
+[00:37:40] conversations
+with real people.
+[00:37:42] Let algorithms assist,
+[00:37:44] but spend your best
+energy with people.
+[00:38:12] Beautiful locations
+like this remind us that
+[00:38:16] “in the beginning
+[00:38:18] God created the heaven
+and the earth. ...
+[00:38:21] And God saw every thing
+that he had made,
+[00:38:24] and, behold,
+it was very good.”
+[00:38:29] Beauty, order,
+and purpose
+[00:38:31] in God’s creations
+[00:38:33] witness his love and
+inspire our reverence.
+[00:38:38] They invite
+wise stewardship.
+[00:38:41] In our natural
+environment,
+[00:38:43] we are organically
+enmeshed
+[00:38:45] with nature’s
+times and seasons;
+[00:38:48] recurring cycles
+of day and night;
+[00:38:51] ebbs and flows of life,
+death, rebirth.
+[00:38:56] Yet, unless
+we're careful,
+[00:38:58] we can lose
+covenant connection
+[00:39:00] to the natural world
+[00:39:01] in today’s modernity of
+artificial conveniences
+[00:39:05] and comforts.
+[00:39:07] In southwestern Utah are
+the Parowan Mountains.
+[00:39:11] North of Parowan City,
+[00:39:14] the Parowan Gap,
+[00:39:16] a 500-foot-deep,
+three-mile-long pass,
+[00:39:19] links the Parowan
+and Cedar Valleys.
+[00:39:23] A Parowan Gap placard
+describes the connections
+[00:39:26] of the Hopi tribe
+with the Parowan Gap
+[00:39:29] this way: The Hopi
+people entered
+[00:39:34] into a sacred covenant
+with Maasaw,
+[00:39:38] the Earth Guardian,
+[00:39:39] declaring their
+responsibility
+[00:39:41] to be preservers,
+[00:39:43] protectors, and stewards
+of the earth.
+[00:39:47] In accordance
+with this covenant,
+[00:39:49] ancestors of the
+Hopi people,
+[00:39:52] or people of long ago,
+[00:39:55] migrated through
+the Parowan Gap to Hopi,
+[00:39:59] the spiritual
+center of the earth.
+[00:40:01] The petroglyphs
+here testify
+[00:40:04] to the fulfillment
+of their covenant
+[00:40:07] with Maasaw.
+[00:40:09] Recently, my wife
+[00:40:10] and I traveled
+to a national park known
+[00:40:12] for its certified
+Dark-Sky starry nights.
+[00:40:17] What is called a "Bortle
+scale" measures
+[00:40:19] light pollution.
+[00:40:21] A Bortle scale
+Class 1 is the darkest
+[00:40:25] night sky.
+A Bortle scale Class
+[00:40:28] 9 is the brightest
+night sky,
+[00:40:31] meaning most
+light polluted.
+[00:40:34] We were in a Bortle scale
+Class 1 or 2 area,
+[00:40:38] very dark and very clear,
+on a moonless night.
+[00:40:43] We put away our phones,
+[00:40:46] roasted marshmallows
+as the sun set,
+[00:40:49] and watched the Milky Way
+through the night.
+[00:40:53] The Milky Way is the
+stuff of myth, marvel,
+[00:40:56] and mystery. Don't you
+love how every culture
+[00:41:01] and people tells
+their own story
+[00:41:03] of the Milky Way?
+[00:41:05] In Chinese,
+Milky Way is Yínhéxì,
+[00:41:08] “The Silver River.”
+In Belarusian,
+[00:41:11] Estonian, Finnish,
+[00:41:13] it is ”The Way
+of the Birds.”
+[00:41:16] Some call the Milky Way
+“The Road to Santiago.”
+[00:41:20] In Cherokee, it’s “The
+Way the Dog Ran Away.”
+[00:41:23] In Hebrew, “The River
+of Light.” IMAX
+[00:41:28] James Webb Space
+Telescope images project
+[00:41:32] even deeper in space
+[00:41:34] what the Hubble
+telescope deep-field
+[00:41:36] images earlier showed.
+As the great
+[00:41:40] prophets Moses
+and Abraham testify,
+[00:41:43] God's creations include
+worlds without number,
+[00:41:48] galaxies on galaxies,
+[00:41:50] even in places where the
+night sky seems empty.
+[00:41:54] The great French
+author Victor Hugo
+[00:41:57] in “Les Misérables”
+put it this way:
+[00:42:01] “Nothing is small,
+actually.”
+[00:42:04] Anyone who leaves
+themselves open
+[00:42:06] to nature knows
+this. Algebra applies
+[00:42:09] to the clouds.
+[00:42:11] The radiance of the star
+benefits the rose.
+[00:42:14] There are miraculous
+relationships
+[00:42:16] between beings
+[00:42:18] and things in this
+inexhaustible whole,
+[00:42:21] from sun to aphid,
+[00:42:23] no one looks down
+on anyone else.
+[00:42:26] Everyone needs
+each other.
+[00:42:31] Truly, “all things denote
+there is a God; yea,
+[00:42:35] even the earth,
+[00:42:36] and all things that are
+upon the face of it, yea,
+[00:42:40] and its motion,
+[00:42:41] yea, and also
+all the planets
+[00:42:43] which move in their
+regular form do
+[00:42:46] witness [that] there is
+a Supreme Creator.”
+[00:42:50] “Yea, all things
+[00:42:51] which come of the earth,
+[00:42:53] in the season thereof,
+are made for the benefit
+[00:42:56] and the use of man,
+[00:42:58] both to please the eye
+[00:42:59] and to gladden
+the heart.”
+[00:43:02] Beauty, says author
+Marilynne Robinson,
+[00:43:05] is the
+“signature of God.”
+[00:43:08] An important way
+to know God is
+[00:43:10] to discern his signature
+[00:43:12] in creations made
+to gladden the heart.
+[00:43:16] Imagine you're preparing
+for a wilderness hike.
+[00:43:20] You light a single candle
+[00:43:22] as you assemble your
+maps, food, sleeping bag,
+[00:43:24] tent, and so on.
+[00:43:27] Because of the light
+in the room,
+[00:43:29] you do not
+notice the candle.
+[00:43:32] Now imagine you turn off
+the light in the room.
+[00:43:36] Now the candle
+shines clear and bright.
+[00:43:39] It illuminates the room.
+[00:43:41] It was not that the lit
+[00:43:43] candle was invisible
+before,
+[00:43:45] it was that the
+room’s artificial
+[00:43:48] light obscured
+the lit candle’s
+[00:43:50] natural light.
+[00:43:53] In some ways,
+we need to be in nature,
+[00:43:57] away from the
+artificial light
+[00:43:59] and the artificiality
+which crowds
+[00:44:02] so much of modern life.
+[00:44:05] There we can see
+God’s light, not
+[00:44:08] as a single candle, but,
+as E.B. White put it,
+[00:44:11] as “the combustion
+of stars.”
+[00:44:16] Digital screens
+can serve us,
+[00:44:18] but they can't substitute
+[00:44:20] for the testimonies
+of nature
+[00:44:23] and the natural world.
+[00:44:25] AI cannot replace
+sunlight, wind,
+[00:44:28] and natural wonder.
+[00:44:30] Digital exchanges are at
+best a poor substitute
+[00:44:34] or, at worst,
+a counterfeit
+[00:44:36] for what we live
+through our senses,
+[00:44:39] hearts, and minds.
+[00:44:41] Our physical
+and spiritual senses
+[00:44:43] and abilities are
+God-given, in part
+[00:44:47] so we can experience
+time,
+[00:44:49] space, and physicality,
+including the stunning,
+[00:44:53] revitalizing beauty
+of our physical world
+[00:44:56] and environment.
+[00:45:00] As the race for AI
+compute intensifies,
+[00:45:05] many express concern
+[00:45:06] for the natural
+resources AI consumes
+[00:45:10] and AI's impact
+on our environment.
+[00:45:14] AI queries often
+consume more compute time
+[00:45:18] and energy than
+traditional computer
+[00:45:20] operations. AI
+data centers require
+[00:45:24] significant amounts
+of land, electricity,
+[00:45:26] and water. The intricate
+supply chains needed
+[00:45:30] to build AI systems
+also tax our natural
+[00:45:33] environment. These
+include the mining,
+[00:45:36] refining, processing,
+and cleaning,
+[00:45:38] rare earth minerals,
+[00:45:40] and other elements
+and components on
+[00:45:42] which AI systems depend.
+[00:45:46] Also, demand for AI
+services continues
+[00:45:50] to increase, so we need
+[00:45:52] to approach the expansion
+of AI infrastructure
+[00:45:56] with wisdom and concern
+for our natural world
+[00:45:58] and environment.
+[00:46:01] Beyond these impacts
+[00:46:02] on our natural
+environment,
+[00:46:04] we need continually
+[00:46:06] to ask about
+how we allow AI
+[00:46:08] to influence our personal
+inner environment
+[00:46:12] and the environment
+we create around us.
+[00:46:16] Studies estimate that
+US adults average five
+[00:46:19] to six hours a day
+on our phones, computers,
+[00:46:21] and televisions.
+[00:46:23] Teenagers spend eight to
+nine hours a day engaged
+[00:46:26] with their screens.
+[00:46:29] We know excessive screen
+time can contribute
+[00:46:31] to depression
+[00:46:33] and anxiety.
+[00:46:35] Overdependence on
+social media
+[00:46:38] and artificial
+intelligence can damage
+[00:46:41] self-esteem, confidence,
+[00:46:43] and contribute to mental
+health challenges.
+[00:46:47] Excessive screen
+time also comes
+[00:46:49] at a high
+opportunity cost.
+[00:46:52] Imagine all the things
+we could do
+[00:46:55] with that time.
+[00:46:57] So, as the saying goes,
+[00:46:59] please make time
+to "touch grass."
+[00:47:04] If you find you're
+more comfortable
+[00:47:05] on your phone
+than with people,
+[00:47:07] or that it's keeping
+you from the delight,
+[00:47:09] serendipity, and
+spontaneity inherent
+[00:47:12] in God's nature, now's
+a good time to change.
+[00:47:17] Find again
+the serenity, calm,
+[00:47:20] and assurance that comes
+[00:47:21] when we re-immerse
+ourselves in the order
+[00:47:24] and beauty of creation.
+[00:47:27] Let quiet, natural
+places put our daily
+[00:47:30] personal concerns
+in perspective.
+[00:47:34] Watering a plant,
+[00:47:36] nurturing a garden;
+[00:47:38] they can restore
+equilibrium.
+[00:47:40] It can uncrowd
+an apartment.
+[00:47:43] It can unclutter a mind.
+[00:47:46] Watch the leaves dance
+[00:47:48] with the first
+kiss of light.
+[00:47:51] Pause as the sun
+[00:47:52] paints the clouds
+with God’s palette.
+[00:47:56] Listen to the stories
+the constellations tell
+[00:47:59] as they wheel
+through the expanses
+[00:48:01] of the heavens.
+[00:48:03] It takes conscious effort
+to slow down.
+[00:48:07] God's goodness
+can enrich our souls.
+[00:48:10] Today's noisy, cluttered,
+[00:48:12] polluted world can make
+it hard to "be still
+[00:48:16] and know that I am God."
+[00:48:19] We curate life
+[00:48:20] to be "insta-perfect,"
+even though we know
+[00:48:24] insta-perfect is neither
+insta nor perfect.
+[00:48:28] Only when we turn
+off the kitchen
+[00:48:30] fan do we remember
+how noisy it is.
+[00:48:34] Sometimes slowing
+things down,
+[00:48:38] those things
+that matter less helps
+[00:48:41] us find the things
+that matter most.
+[00:48:45] In an age of AI,
+[00:48:47] what tech insiders
+warned earlier is even
+[00:48:50] more true now.
+[00:48:53] If you're not paying
+for the product,
+[00:48:55] you are the product.
+[00:48:58] Many social media
+[00:48:59] and AI algorithms
+optimize
+[00:49:01] for online use, sharing,
+[00:49:04] and monetized
+advertising profit.
+[00:49:07] Money-driven apps
+can foster suspicion,
+[00:49:10] division, and depression.
+[00:49:13] Also telling is that
+the tech gurus
+[00:49:17] who most understand
+the tech protect
+[00:49:20] their children from
+[00:49:21] excessive
+social media use.
+[00:49:25] When I can't
+get out to hike,
+[00:49:27] I sometimes curl up
+[00:49:29] with an actual
+hardcover book, like
+[00:49:32] the journals
+of John Muir,
+[00:49:34] one of America's
+great conservationists.
+[00:49:38] This great naturalist
+helped champion Yosemite
+[00:49:42] as one of the first
+US national parks.
+[00:49:45] Here’s a Muir journal
+entry from 23
+[00:49:48] June from his book
+“My First Summer
+[00:49:52] in the Sierra.”
+[00:49:53] Quote,
+[00:49:55] “Oh, these vast, calm,
+[00:49:57] measureless mountain
+days,
+[00:50:00] inciting at once
+to work and rest!
+[00:50:03] Days in whose light
+everything seems
+[00:50:06] equally divine,
+[00:50:09] opening a thousand
+windows
+[00:50:10] to show us God.
+Nevermore,
+[00:50:15] however weary,
+should one faint
+[00:50:18] by the way who gains
+the blessings of one
+[00:50:20] mountain day;
+[00:50:22] whatever his fate,
+long life, short life,
+[00:50:28] stormy or calm,
+he is rich forever.”
+[00:50:34] Can we use AI to deepen
+experience with nature?
+[00:50:38] Yes. A chatbot
+can suggest hikes, parks,
+[00:50:42] seasonal activities.
+[00:50:44] It can create a nature
+scavenger list.
+[00:50:47] It can identify
+plants or insects.
+[00:50:50] But the real
+exploring happens
+[00:50:53] when we go exploring.
+[00:50:55] Step outside
+digital reality
+[00:50:58] into physical reality.
+[00:51:02] Be spiritually present
+in the moment.
+[00:51:05] Invite friends or family,
+[00:51:06] but put your device away.
+[00:51:09] When we step outside,
+[00:51:11] we step into God's
+classroom.
+[00:51:14] Nature teaches patience
+as seeds grow,
+[00:51:18] humility as storms pass,
+[00:51:21] and joy as sunlight
+warms the earth.
+[00:51:24] These lessons are
+not downloaded,
+[00:51:27] they’re lived.
+As we reverence in
+[00:51:30] and care for creation,
+[00:51:32] we honor the Creator.
+[00:51:34] Every breath of fresh,
+[00:51:36] crisp air can spark
+gratitude.
+[00:51:40] Intentionally choose
+moments that gladden
+[00:51:42] the heart
+and lift the soul.
+[00:51:45] Technology can inform us,
+[00:51:48] but without
+the Spirit it cannot
+[00:51:50] transform our nature
+or our being.
+[00:51:54] Let us wisely use AI
+[00:51:56] and technology tools
+to deepen faith
+[00:51:58] and spiritual
+understanding,
+[00:52:00] strengthen relationships
+and families,
+[00:52:03] and instill reverence
+[00:52:05] and gratitude
+for God's creations.
+[00:52:47] Discipleship is a
+covenant journey.
+[00:52:52] AI is a tool.
+[00:52:54] When we rely on the
+Spirit, practice wisdom,
+[00:52:58] and choose
+trusted sources,
+[00:53:01] technology can help us
+deepen our relationships
+[00:53:04] with God (Thou),
+self (I), others
+[00:53:09] (They), and the natural
+world and environment
+[00:53:13] (It).
+[00:53:14] In our conversation,
+[00:53:16] I invited us
+to first set guidelines
+[00:53:20] for how you will use AI.
+[00:53:22] So AI does not
+get between you
+[00:53:25] and your personal
+relationship with God.
+[00:53:28] Second, write down
+three truths about
+[00:53:31] who you are: a
+child of God,
+[00:53:33] a child of the covenant,
+[00:53:35] and a disciple
+of Jesus Christ.
+[00:53:38] Place them somewhere
+visible; each
+[00:53:40] time you see them,
+[00:53:41] pause and remember.
+[00:53:44] Third, send one
+thoughtful message
+[00:53:47] that you write yourself
+or visit in a personal
+[00:53:51] and meaningful way
+a family member, friend,
+[00:53:55] roommate, or neighbor.
+[00:53:57] Fourth, spend meaningful
+time in nature.
+[00:54:01] Silence your
+notifications.
+[00:54:04] Offer a prayer of
+gratitude for the beauty
+[00:54:06] and testimony of all
+the things that denote
+[00:54:10] the natural order
+[00:54:12] and the loving
+purposes of God,
+[00:54:14] the Great Creator.
+[00:54:16] In a world of
+accelerating technology
+[00:54:19] and artificial
+intelligence,
+[00:54:22] may we never lose
+the divine intelligence
+[00:54:24] that matters most:
+[00:54:26] the voice of God.
+[00:54:28] May we listen for His
+whisper amid the noise.
+[00:54:33] Love one another
+beyond algorithms,
+[00:54:36] and steward creation
+[00:54:37] and the environment
+with reverence.
+[00:54:41] In conclusion,
+[00:54:42] to chart our best future
+[00:54:44] in an age of artificial
+intelligence,
+[00:54:47] we need what the poet
+W.B. Yeats called
+[00:54:50] our “deep heart’s core.”
+[00:54:53] Ultimately, neither
+in humans nor in AI,
+[00:54:57] can we promote
+the greater good simply
+[00:54:59] by relying on “do not...”
+[00:55:01] guardrails or
+constraints,
+[00:55:04] particularly at this
+critical juncture
+[00:55:06] in AI capacity
+and potential.
+[00:55:09] We owe it to ourselves
+to prioritize AI,
+[00:55:13] which increases
+opportunities
+[00:55:15] for what I
+call an "AI gift
+[00:55:18] of human possibility."
+[00:55:20] An authentic AI gift
+of possibility can expand
+[00:55:25] human agency and dignity;
+[00:55:28] prioritize learning and
+enlarge human character;
+[00:55:32] and empower individuals
+to find dignity, place,
+[00:55:36] and purpose
+as each contributes
+[00:55:39] to the greater good.
+[00:55:42] I want AI to be
+morally grounded
+[00:55:45] and to have a
+moral compass.
+[00:55:47] I want AI which inspires
+and enables anyone,
+[00:55:51] anywhere, to have
+the possibility
+[00:55:55] to become anything.
+[00:55:58] We should design AI
+[00:55:59] to help give this gift
+of possibility to all.
+[00:56:04] I close with a personal
+experience
+[00:56:06] that illustrates anyone,
+[00:56:08] anywhere having
+the possibility
+[00:56:11] to become anything.
+[00:56:14] Recently, I visited
+the small island of Nevis
+[00:56:18] in the Eastern
+Caribbean. Nevis is
+[00:56:21] five miles wide by
+seven miles long,
+[00:56:26] 35 square miles, a
+nowhere dot in the ocean.
+[00:56:32] I went to Nevis
+[00:56:33] because I wanted
+to witness
+[00:56:35] for myself the gift
+of possibility. I found
+[00:56:40] on the small
+island of Nevis
+[00:56:43] the home and birthplace
+of a man
+[00:56:45] who changed the world.
+[00:56:48] This individual
+shares his name
+[00:56:50] with a hit
+hip hop musical
+[00:56:53] and with his face
+on the US $10 bill.
+[00:56:57] I also found on the small
+island of Nevis
+[00:57:00] a young schoolteacher.
+[00:57:02] This schoolteacher
+proudly says a student
+[00:57:04] from his island
+changed the world.
+[00:57:08] This diligent teacher
+teaches his geography
+[00:57:11] and Spanish classes,
+fully believing
+[00:57:15] any of his students
+may be the next
+[00:57:18] Alexander Hamilton.
+[00:57:21] Anyone, anywhere,
+has the possibility
+[00:57:25] to become anything.
+[00:57:29] Everywhere I go, now to
+more than 120 countries
+[00:57:33] and territories,
+[00:57:34] I see human potential
+and possibility. With AI,
+[00:57:40] we should promote
+human agency
+[00:57:43] and enlarge
+human capacity.
+[00:57:45] We want each
+individual to flourish
+[00:57:49] as we contribute
+to the greater good,
+[00:57:52] enlarge abundance,
+and share prosperity.
+[00:57:56] It’s why we need faith,
+moral agency
+[00:58:00] and moral compass, and
+the gift of possibility
+[00:58:04] in an age of artificial
+intelligence.
+[00:58:09] May you discern
+with the gift
+[00:58:10] of the Holy Ghost
+[00:58:13] what is real and unreal,
+true and untrue,
+[00:58:20] uplifting and not
+uplifting, with faith
+[00:58:25] and righteous intent.
+[00:58:27] Please choose wisely
+to follow Jesus Christ.
+[00:58:31] Work with faith,
+obedience,
+[00:58:33] and diligence to become
+all you can become
+[00:58:37] as a child of God.
+[00:58:40] Trust and believe in God.
+[00:58:43] May he bless you
+with every opportunity
+[00:58:46] to learn and serve
+with every good gift
+[00:58:49] and enduring joy,
+[00:58:50] I pray in the name
+of Jesus Christ, amen.
