@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YouTube + Sottotitoli Personalizzati</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #0f0f0f;
+      color: #e0e0e0;
+      font-family: system-ui, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 24px 16px;
+    }
+
+    h1 {
+      font-size: 1.1rem;
+      font-weight: 500;
+      color: #aaa;
+      margin-bottom: 16px;
+      letter-spacing: 0.02em;
+    }
+
+    /* ── Player wrapper ─────────────────────────────────────── */
+    #player-wrap {
+      position: relative;
+      width: 100%;
+      max-width: 900px;
+      aspect-ratio: 16 / 9;
+      background: #000;
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    #yt-player {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    /* ── Caption overlay ────────────────────────────────────── */
+    #caption-overlay {
+      position: absolute;
+      bottom: 56px;          /* above the YouTube control bar */
+      left: 50%;
+      transform: translateX(-50%);
+      width: 90%;
+      text-align: center;
+      pointer-events: none;  /* clicks pass through to the player */
+      z-index: 10;
+    }
+
+    #caption-text {
+      display: inline-block;
+      background: rgba(0, 0, 0, 0.75);
+      color: #fff;
+      font-size: clamp(0.85rem, 2vw, 1.25rem);
+      line-height: 1.45;
+      padding: 4px 12px;
+      border-radius: 4px;
+      white-space: pre-line;
+      max-width: 100%;
+      min-height: 1.6em;
+    }
+
+    #caption-text:empty { display: none; }
+
+    /* ── Controls bar below the player ─────────────────────── */
+    #controls {
+      width: 100%;
+      max-width: 900px;
+      margin-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    #controls label { font-size: 0.85rem; color: #aaa; }
+
+    #caption-toggle {
+      margin-left: auto;
+      background: #272727;
+      color: #e0e0e0;
+      border: 1px solid #444;
+      border-radius: 4px;
+      padding: 5px 14px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      transition: background 0.15s;
+    }
+    #caption-toggle:hover { background: #3a3a3a; }
+    #caption-toggle.on { border-color: #f00; color: #f66; }
+
+    /* ── "No captions" notice ───────────────────────────────── */
+    #no-captions-notice {
+      display: none;
+      width: 100%;
+      max-width: 900px;
+      margin-top: 12px;
+      padding: 10px 16px;
+      background: #1e1400;
+      border: 1px solid #554400;
+      border-radius: 4px;
+      font-size: 0.85rem;
+      color: #cca;
+    }
+  </style>
+</head>
+<body>
+
+<h1>YouTube + Sottotitoli Personalizzati</h1>
+
+<div id="player-wrap">
+  <div id="yt-player"></div>
+  <div id="caption-overlay">
+    <span id="caption-text"></span>
+  </div>
+</div>
+
+<div id="controls">
+  <label id="caption-status">Caricamento sottotitoli…</label>
+  <button id="caption-toggle" class="on" title="Attiva/disattiva sottotitoli">CC ✓</button>
+</div>
+
+<div id="no-captions-notice">
+  ⚠ Nessun file di sottotitoli trovato per questo video (<code id="missing-vtt-path"></code>).
+  Aggiungi un file <code>.vtt</code> nella cartella <code>captions/</code> del repository.
+</div>
+
+<script>
+/* ============================================================
+   Configuration
+   ============================================================ */
+
+/** Read video ID from ?v=... query param, fallback to a demo ID. */
+const params    = new URLSearchParams(location.search);
+const VIDEO_ID  = params.get("v") || "jNQXAC9IVRw";
+
+/**
+ * Caption file to load.
+ * Default: captions/<VIDEO_ID>.vtt
+ * Override with ?captions=captions/myfile.vtt
+ */
+const CAPTIONS_PATH = params.get("captions") || `captions/${VIDEO_ID}.vtt`;
+
+/* ============================================================
+   State
+   ============================================================ */
+let cues         = [];      // [{start, end, text}, …]
+let captionsOn   = true;
+let syncInterval = null;
+
+/* ============================================================
+   YouTube IFrame API bootstrap
+   ============================================================ */
+const tag = document.createElement("script");
+tag.src   = "https://www.youtube.com/iframe_api";
+document.head.appendChild(tag);
+
+let player;
+window.onYouTubeIframeAPIReady = function () {
+  player = new YT.Player("yt-player", {
+    videoId: VIDEO_ID,
+    playerVars: {
+      autoplay:       0,
+      rel:            0,
+      modestbranding: 1,
+      // Disable YouTube's own captions so they don't stack with ours.
+      cc_load_policy: 0,
+      cc_lang_pref:   "none",
+    },
+    events: {
+      onReady:       onPlayerReady,
+      onStateChange: onPlayerStateChange,
+    },
+  });
+};
+
+function onPlayerReady() {
+  // Kick off caption polling
+  syncInterval = setInterval(syncCaptions, 100);
+}
+
+function onPlayerStateChange(event) {
+  if (event.data === YT.PlayerState.ENDED) {
+    document.getElementById("caption-text").textContent = "";
+  }
+}
+
+/* ============================================================
+   WebVTT loader & parser
+   ============================================================ */
+async function loadCaptions(path) {
+  const status  = document.getElementById("caption-status");
+  const notice  = document.getElementById("no-captions-notice");
+
+  try {
+    const res = await fetch(path);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const text = await res.text();
+    cues = parseVTT(text);
+    status.textContent = `${cues.length} sottotitolo${cues.length !== 1 ? "i" : ""} caricato${cues.length !== 1 ? "i" : ""}`;
+  } catch (_) {
+    cues = [];
+    status.textContent = "Nessun sottotitolo";
+    notice.style.display = "block";
+    document.getElementById("missing-vtt-path").textContent = path;
+  }
+}
+
+/**
+ * Minimal WebVTT parser.
+ * Handles standard cues: timestamp --> timestamp\ntext
+ * Strips <tags>, ignores NOTE/STYLE/REGION blocks.
+ */
+function parseVTT(raw) {
+  const result = [];
+  const lines  = raw.replace(/\r\n/g, "\n").split("\n");
+  let i = 0;
+
+  while (i < lines.length) {
+    const line = lines[i].trim();
+
+    // Skip header, NOTE, STYLE, REGION blocks and blank lines
+    if (!line || line === "WEBVTT" || /^NOTE|^STYLE|^REGION/.test(line)) {
+      i++;
+      continue;
+    }
+
+    // Cue identifier (optional text line before the timing line)
+    let timingLine = line;
+    if (!line.includes("-->")) {
+      i++;
+      timingLine = (lines[i] || "").trim();
+    }
+
+    if (!timingLine.includes("-->")) { i++; continue; }
+
+    const [startStr, endStr] = timingLine.split("-->").map(s => s.trim().split(" ")[0]);
+    const start = vttTimeToSeconds(startStr);
+    const end   = vttTimeToSeconds(endStr);
+
+    i++;
+    const textLines = [];
+    while (i < lines.length && lines[i].trim() !== "") {
+      // Strip VTT inline tags like <b>, <i>, <c.color>, <00:00:00.000>
+      textLines.push(lines[i].replace(/<[^>]+>/g, "").trim());
+      i++;
+    }
+
+    if (!isNaN(start) && !isNaN(end) && textLines.length) {
+      result.push({ start, end, text: textLines.join("\n") });
+    }
+    i++;
+  }
+
+  return result;
+}
+
+function vttTimeToSeconds(ts) {
+  // Accepts HH:MM:SS.mmm or MM:SS.mmm
+  const parts = ts.split(":");
+  if (parts.length === 3) {
+    return +parts[0] * 3600 + +parts[1] * 60 + parseFloat(parts[2]);
+  }
+  if (parts.length === 2) {
+    return +parts[0] * 60 + parseFloat(parts[1]);
+  }
+  return NaN;
+}
+
+/* ============================================================
+   Caption sync (runs every 100 ms)
+   ============================================================ */
+function syncCaptions() {
+  if (!captionsOn || !player || typeof player.getCurrentTime !== "function") return;
+
+  const t    = player.getCurrentTime();
+  const cue  = cues.find(c => t >= c.start && t < c.end) || null;
+  const el   = document.getElementById("caption-text");
+  el.textContent = cue ? cue.text : "";
+}
+
+/* ============================================================
+   CC toggle button
+   ============================================================ */
+document.getElementById("caption-toggle").addEventListener("click", function () {
+  captionsOn = !captionsOn;
+  this.textContent       = captionsOn ? "CC ✓" : "CC ✗";
+  this.classList.toggle("on", captionsOn);
+  if (!captionsOn) document.getElementById("caption-text").textContent = "";
+});
+
+/* ============================================================
+   Boot
+   ============================================================ */
+loadCaptions(CAPTIONS_PATH);
+</script>
+</body>
+</html>
